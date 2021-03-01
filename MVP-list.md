@@ -4,7 +4,7 @@ Eventlite allows users to search for and buy tickets for events or create their 
 ### 1. User can move ship
 * User can move ship around the 2d map. (03/01/20) 2 days.
 
-### 2. 2. Energy Boxes, Shield Boxes, and Aliens Appear. (03/03/20) 2 days.
+### 2. Energy Boxes, Shield Boxes, and Aliens Appear. (03/03/20) 2 days.
 * All 3 event elements appear randomly on the 2d map. 
 * All 3 event elements have a subtile animation that makes it easier for the user to visually see. 
 
