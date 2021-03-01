@@ -1,6 +1,6 @@
 # MVP-list
 
-Eventlite allows users to search for and buy tickets for events or create their own events. 
+Alien Invasion Game. 
 ### 1. User can move ship
 * User can move ship around the 2d map. (03/01/20) 2 days.
 
