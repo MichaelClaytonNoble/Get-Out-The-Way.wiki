@@ -2,7 +2,7 @@
 
 # Example of Gameplay 
 
-![Wireframe](https://user-images.githubusercontent.com/31423958/109582042-42e4f280-7ab2-11eb-84c8-f6e6d9527343.png)
+![Wireframe](https://user-images.githubusercontent.com/31423958/109583589-f8b14080-7ab4-11eb-848d-1c3b454b3ce8.png)
 
 ### legend
 1. red box: energy
