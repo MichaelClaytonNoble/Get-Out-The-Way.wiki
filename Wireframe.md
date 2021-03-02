@@ -1,4 +1,3 @@
-# Wireframe
 
 # Example of Gameplay 
 
@@ -9,3 +8,11 @@
 2. yellow box: shield
 3. green circles: aliens
 4. gold/fuscia angles: ship 
+
+Ship Movement: 
+* Arrow keys will control the ships direction
+* Space will change the speed. 
+* [A] key will be used to toggle ship defenses. 
+
+Game Controls: 
+* Pausing will be automatic. When the user is pressing a key the game will pause. When the user presses a key it will resume. 
