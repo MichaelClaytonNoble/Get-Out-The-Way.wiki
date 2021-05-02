@@ -46,4 +46,3 @@ Alien ship directionality example
 
  * Sound effects
  * Side action pane that displays relevant events to the user.
-
