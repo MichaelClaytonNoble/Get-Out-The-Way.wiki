@@ -6,6 +6,7 @@ Move your ship out of the way and collect the energy boxes before your ship runs
  * HTML5
  * CSS3
  * Three.js
+ * Howler.js
 
 ## Gameplay
  * The player moves the ship around the map while avoiding the green alien ships. The player's goal is to collect the red cubes that appear randomly on the map. The longer the player takes to reach the red cube the less points he/she receives. 
@@ -39,9 +40,10 @@ Move your ship out of the way and collect the energy boxes before your ship runs
 Alien ship directionality example
 <img src="https://user-images.githubusercontent.com/31423958/116797830-e3e62e80-aa9e-11eb-9318-3fb7bfed7ae3.png" width="760"> 
 
+## Additional features
+ * A music player that allows the user to select which song [] wants to listen to. 
+<img src="https://user-images.githubusercontent.com/31423958/116798015-6d4a3080-aaa0-11eb-83e4-1003db2eb517.png" width="200">
 
-
-
-
-
+ * Sound effects
+ * Side action pane that displays relevant events to the user.
 
